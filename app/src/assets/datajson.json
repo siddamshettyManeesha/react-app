@@ -1,0 +1,11 @@
+{
+    "products":[
+        {
+            "name":"kurta",
+            "price":"800"
+        },{
+            "name":"anarkali",
+            "price":"1200"
+        }
+    ]
+}
